@@ -1382,6 +1382,205 @@
             </div>
         </section>
 
+
+        <!-- ======================================================== -->
+        <!-- حاسبة تكلفة نقل العفش التفاعلية بالرياض (Interactive Moving Cost Calculator) -->
+        <!-- ======================================================== -->
+        <section id="moving-cost-calculator" class="py-16 bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900 text-white border-t border-b border-[#ff7d03]/30 relative overflow-hidden">
+            <div class="absolute -right-20 -top-20 w-72 h-72 bg-[#ff7d03]/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -left-20 -bottom-20 w-72 h-72 bg-[#065ac2]/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="container mx-auto px-4 md:px-8 max-w-4xl relative z-10">
+                <!-- Visual Review Badge -->
+                <div class="text-center mb-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-500/20 border border-emerald-500/60 shadow-lg text-emerald-300 text-xs md:text-sm font-bold">
+                        <span class="flex h-2.5 w-2.5 relative">
+                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+                        </span>
+                        <span>✨ أداة حصرية ذكية: احسب تكلفة نقل عفشك بالرياض بدقة خلال ثوانٍ</span>
+                    </div>
+                </div>
+
+                <div class="text-center mb-10">
+                    <h2 class="text-3xl md:text-4xl font-black text-white mb-3">
+                        حاسبة <span class="text-[#ff7d03]">تكلفة نقل العفش بالرياض</span> الفورية (خصم 30%)
+                    </h2>
+                    <p class="text-gray-300 text-base md:text-lg max-w-2xl mx-auto">
+                        حدد تفاصيل شقتك أو فيلتك لتحصل على تقدير سعري فوري دقيق ومباشر لخدمات النقل والفك والتغليف.
+                    </p>
+                </div>
+
+                <!-- Calculator Form Card -->
+                <div class="bg-gray-850 bg-gray-900/90 backdrop-blur-xl border border-gray-700/80 rounded-3xl p-6 sm:p-10 shadow-2xl">
+                    <form id="jadmoves-calc-form" onsubmit="event.preventDefault(); calculatePrice();" class="space-y-6">
+                        
+                        <!-- Step 1: نوع السكن أو الحجم -->
+                        <div>
+                            <label class="block text-sm font-bold text-gray-200 mb-2">1. نوع السكن أو حجم الأثاث المنقول:</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="property_type" value="studio" class="peer sr-only" checked onchange="calculatePrice()">
+                                    <div class="p-3 text-center rounded-xl border border-gray-700 peer-checked:border-[#ff7d03] peer-checked:bg-[#ff7d03]/15 transition">
+                                        <span class="text-xl block mb-1">📦</span>
+                                        <span class="text-xs font-bold text-gray-200">غرفة / استوديو</span>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="property_type" value="apt_small" class="peer sr-only" onchange="calculatePrice()">
+                                    <div class="p-3 text-center rounded-xl border border-gray-700 peer-checked:border-[#ff7d03] peer-checked:bg-[#ff7d03]/15 transition">
+                                        <span class="text-xl block mb-1">🏢</span>
+                                        <span class="text-xs font-bold text-gray-200">شقة (2 - 3 غرف)</span>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="property_type" value="apt_large" class="peer sr-only" onchange="calculatePrice()">
+                                    <div class="p-3 text-center rounded-xl border border-gray-700 peer-checked:border-[#ff7d03] peer-checked:bg-[#ff7d03]/15 transition">
+                                        <span class="text-xl block mb-1">🏬</span>
+                                        <span class="text-xs font-bold text-gray-200">شقة (4 - 5 غرف)</span>
+                                    </div>
+                                </label>
+                                <label class="cursor-pointer">
+                                    <input type="radio" name="property_type" value="villa" class="peer sr-only" onchange="calculatePrice()">
+                                    <div class="p-3 text-center rounded-xl border border-gray-700 peer-checked:border-[#ff7d03] peer-checked:bg-[#ff7d03]/15 transition">
+                                        <span class="text-xl block mb-1">🏰</span>
+                                        <span class="text-xs font-bold text-gray-200">فيلا / دوبلكس</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: مسار النقل -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="calc-from" class="block text-sm font-bold text-gray-200 mb-1.5">2. النقل من حي:</label>
+                                <select id="calc-from" class="w-full bg-gray-800 border border-gray-700 text-white rounded-xl p-3 text-sm focus:border-[#ff7d03] outline-none" onchange="calculatePrice()">
+                                    <option value="same">نفس المنطقة / حي قريب</option>
+                                    <option value="north">شمال الرياض (الملقا، النرجس، الياسمين، العارض، حطين)</option>
+                                    <option value="east">شرق الرياض (الروضة، المونسية، اليرموك، قرطبة)</option>
+                                    <option value="west">غرب الرياض (ظهرة لبن، السويدي، العريجاء)</option>
+                                    <option value="center">وسط وجنوب الرياض (العليا، الملز، الشفا)</option>
+                                    <option value="outside">خارج مدينة الرياض (جدة، الدمام، القصيم...)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="calc-elevator" class="block text-sm font-bold text-gray-200 mb-1.5">3. حالة المصعد والدور:</label>
+                                <select id="calc-elevator" class="w-full bg-gray-800 border border-gray-700 text-white rounded-xl p-3 text-sm focus:border-[#ff7d03] outline-none" onchange="calculatePrice()">
+                                    <option value="ground">دور أرضي أو يوجد مصعد متسع (مجاني)</option>
+                                    <option value="stairs_low">درج (الدور 1 - 2 بدون مصعد)</option>
+                                    <option value="stairs_high">درج (الدور 3 فما فوق بدون مصعد)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: الخدمات الإضافية المطلوبة -->
+                        <div>
+                            <label class="block text-sm font-bold text-gray-200 mb-2">4. الخدمات الإضافية المطلوبة:</label>
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-gray-700 bg-gray-800/60 cursor-pointer hover:border-gray-500 transition">
+                                    <input type="checkbox" id="calc-assembly" checked class="w-4 h-4 text-[#ff7d03] rounded border-gray-600 focus:ring-0" onchange="calculatePrice()">
+                                    <span class="text-xs font-medium text-gray-200">🔧 فك وتركيب الأثاث والستائر</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-gray-700 bg-gray-800/60 cursor-pointer hover:border-gray-500 transition">
+                                    <input type="checkbox" id="calc-packaging" checked class="w-4 h-4 text-[#ff7d03] rounded border-gray-600 focus:ring-0" onchange="calculatePrice()">
+                                    <span class="text-xs font-medium text-gray-200">📦 تغليف كرتوني وفقاعي شامل</span>
+                                </label>
+                                <label class="flex items-center gap-2.5 p-3 rounded-xl border border-gray-700 bg-gray-800/60 cursor-pointer hover:border-gray-500 transition">
+                                    <input type="checkbox" id="calc-ac" class="w-4 h-4 text-[#ff7d03] rounded border-gray-600 focus:ring-0" onchange="calculatePrice()">
+                                    <span class="text-xs font-medium text-gray-200">❄️ فك وتركيب المكيفات</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Result Display Box -->
+                        <div class="mt-8 p-6 rounded-2xl bg-gradient-to-r from-gray-800 via-gray-850 to-gray-800 border-2 border-emerald-500/60 text-center shadow-inner relative">
+                            <span class="text-xs text-emerald-400 font-bold uppercase tracking-wider block mb-1">🎉 السعر التقديري المتوقع بعد خصم 30%:</span>
+                            <div class="flex items-center justify-center gap-2 my-2">
+                                <span id="calc-price-min" class="text-4xl md:text-5xl font-black text-white">350</span>
+                                <span class="text-2xl font-bold text-gray-400">-</span>
+                                <span id="calc-price-max" class="text-4xl md:text-5xl font-black text-emerald-400">550</span>
+                                <span class="text-xl font-bold text-amber-400 mr-2">ريال سعودي</span>
+                            </div>
+                            <p id="calc-note" class="text-xs text-gray-300 mt-2">يشمل دينا نقل مجهزة + عمالة محترفة + فك وتركيب وتغليف مع ضمان سلامة العفش 100%.</p>
+
+                            <!-- CTAs -->
+                            <div class="mt-6 flex flex-wrap justify-center items-center gap-4">
+                                <a id="calc-whatsapp-btn" href="https://api.whatsapp.com/send?phone=966541944158&text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%20%D8%AC%D8%A7%D8%AF%20%D9%85%D9%88%D9%81%D8%B2%D8%8C%20%D8%AD%D8%B3%D8%A8%D8%AA%20%D8%A7%D9%84%D8%AA%D9%83%D9%84%D9%81%D8%A9%20%D9%85%D9%86%20%D8%A7%D9%84%D8%AD%D8%A7%D8%B3%D8%A8%D8%A9%20%D9%88%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AA%D8%A3%D9%83%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D9%86%D9%82%D9%84%20%D8%B9%D9%81%D8%B4" target="_blank" class="inline-flex items-center gap-2 px-6 py-3 bg-emerald-600 hover:bg-emerald-500 text-white font-bold rounded-xl shadow-lg transition">
+                                    <span>💬 تثبيت العرض عبر واتساب</span>
+                                </a>
+                                <a href="tel:0541944158" class="inline-flex items-center gap-2 px-6 py-3 bg-[#ff7d03] hover:bg-[#e06900] text-white font-bold rounded-xl shadow-lg transition">
+                                    <span>📞 اتصال فوري: 0541944158</span>
+                                </a>
+                            </div>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <script>
+        function calculatePrice() {
+            var prop = document.querySelector('input[name="property_type"]:checked') ? document.querySelector('input[name="property_type"]:checked').value : 'studio';
+            var route = document.getElementById('calc-from') ? document.getElementById('calc-from').value : 'same';
+            var elevator = document.getElementById('calc-elevator') ? document.getElementById('calc-elevator').value : 'ground';
+            var assembly = document.getElementById('calc-assembly') && document.getElementById('calc-assembly').checked;
+            var packaging = document.getElementById('calc-packaging') && document.getElementById('calc-packaging').checked;
+            var ac = document.getElementById('calc-ac') && document.getElementById('calc-ac').checked;
+
+            var baseMin = 250;
+            var baseMax = 350;
+
+            if (prop === 'studio') {
+                baseMin = 250; baseMax = 400;
+            } else if (prop === 'apt_small') {
+                baseMin = 450; baseMax = 750;
+            } else if (prop === 'apt_large') {
+                baseMin = 750; baseMax = 1200;
+            } else if (prop === 'villa') {
+                baseMin = 1300; baseMax = 2200;
+            }
+
+            if (route === 'outside') {
+                baseMin += 800; baseMax += 1400;
+            } else if (route !== 'same') {
+                baseMin += 50; baseMax += 100;
+            }
+
+            if (elevator === 'stairs_low') {
+                baseMin += 50; baseMax += 100;
+            } else if (elevator === 'stairs_high') {
+                baseMin += 100; baseMax += 200;
+            }
+
+            if (!assembly) {
+                baseMin = Math.max(180, baseMin - 100);
+                baseMax = Math.max(250, baseMax - 150);
+            }
+            if (!packaging) {
+                baseMin = Math.max(180, baseMin - 80);
+                baseMax = Math.max(250, baseMax - 120);
+            }
+            if (ac) {
+                baseMin += 100; baseMax += 200;
+            }
+
+            var minEl = document.getElementById('calc-price-min');
+            var maxEl = document.getElementById('calc-price-max');
+            if (minEl && maxEl) {
+                minEl.textContent = baseMin;
+                maxEl.textContent = baseMax;
+            }
+            
+            var waBtn = document.getElementById('calc-whatsapp-btn');
+            if (waBtn) {
+                var msg = "مرحبا شركة جاد موفز، استخدمت حاسبة نقل العفش التفاعلية بالموقع وقدرت التكلفة بين " + baseMin + " و " + baseMax + " ريال. أرغب في تأكيد الحجز والاستفادة من خصم الـ 30%.";
+                waBtn.href = "https://api.whatsapp.com/send?phone=966541944158&text=" + encodeURIComponent(msg);
+            }
+        }
+        </script>
+
+
 <section id="pricing-factors" class="py-16 bg-gray-50 text-gray-800 border-t border-gray-100">
             <div class="container mx-auto px-4 md:px-8 max-w-5xl">
                 <div class="text-center mb-12">
@@ -2088,7 +2287,10 @@
                             <li><a href="./villa-moving-in-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🏰 نقل عفش فلل وقصور</a></li>
                             <li><a href="./pickup-furniture-moving-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🛻 دباب نقل عفش وأغراض</a></li>
                             <li><a href="./ikea-furniture-moving-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🛋️ نقل وتركيب أثاث إيكيا</a></li>
+                            <li><a href="./kitchen-moving-in-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🍳 فك وتركيب وتعديل المطابخ</a></li>
                             <li><a href="./bedroom-moving/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🛏️ نقل غرف النوم بالرياض</a></li>
+                            <li><a href="./hotel-furniture-moving-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🏨 نقل أثاث الفنادق والشقق المفروشة</a></li>
+                            <li><a href="./kids-room-moving-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🧸 نقل غرف نوم ومستلزمات الأطفال</a></li>
                             <li><a href="./office-moving-in-riyadh/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🏢 نقل مكاتب وشركات</a></li>
                             <li><a href="./packaging/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">📦 تغليف محترف للأثاث</a></li>
                             <li><a href="./furniture-assembly/" class="text-gray-400 hover:text-[#ff7d03] transition-colors flex items-center gap-2">🔧 فك وتركيب الأثاث</a></li>

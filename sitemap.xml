@@ -236,4 +236,28 @@
         <changefreq>weekly</changefreq>
         <priority>0.80</priority>
     </url>
+    <url>
+        <loc>https://jadmoves.com/kitchen-moving-in-riyadh/</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/hotel-furniture-moving-riyadh/</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/kids-room-moving-riyadh/</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.90</priority>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/blog/fast-furniture-moving-plan-riyadh/</loc>
+        <lastmod>2026-11-28</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.85</priority>
+    </url>
 </urlset>
