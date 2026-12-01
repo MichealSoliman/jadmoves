@@ -4,9 +4,17 @@ module.exports = {
     "./*.html",
     "./**/*.html",
     "./src/**/*.{html,js}",
+    "./js/**/*.js",
   ],
   theme: {
     extend: {
+      colors: {
+        brand: '#ff7d03',
+        'brand-hover': '#f77416',
+        primary: '#065ac2',
+        'primary-hover': '#0548a0',
+        'gray-850': '#18202f',
+      },
       animation: {
         'gradient-x': 'gradient-x 3s ease infinite',
         'subtle-zoom': 'subtle-zoom 20s ease-out forwards',
