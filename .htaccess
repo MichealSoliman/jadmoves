@@ -29,11 +29,26 @@ Options -Indexes
   Require all denied
 </FilesMatch>
 
-# ---- 410 Gone for Removed Blog Pages (Tells Google Search to immediately de-index blog) ----
-RedirectMatch 410 ^/blogs(/.*)?$
+# ---- 301 Reclaim Ranking Authority from Legacy Blog & Storage URLs (GSC Pages.csv) ----
+Redirect 301 /blogs/moving-furniture-for-villas-and-palaces-in-riyadh/ https://jadmoves.com/villa-moving-in-riyadh/
+Redirect 301 /blogs/best-furniture-moving-company-riyadh/ https://jadmoves.com/best-furniture-moving-company-riyadh/
+Redirect 301 /blogs/best-furniture-moving-company-west-riyadh/ https://jadmoves.com/best-furniture-moving-company-riyadh/
+Redirect 301 /blogs/best-full-service-furniture-moving-company-riyadh/ https://jadmoves.com/services/
+Redirect 301 /blogs/best-office-and-company-moving-company-riyadh/ https://jadmoves.com/office-moving-in-riyadh/
+Redirect 301 /blogs/furniture-packing-in-riyadh/ https://jadmoves.com/packaging/
+Redirect 301 /blogs/protecting-furniture-from-moisture/ https://jadmoves.com/packaging/
+Redirect 301 /blogs/moving-furniture-safely-expanded/ https://jadmoves.com/blog/furniture-moving-steps-riyadh/
+Redirect 301 /blogs/furniture-moving-prices-in-riyadh/ https://jadmoves.com/blog/furniture-moving-prices-riyadh/
+Redirect 301 /blogs/how-to-choose-a-reliable-moving-company/ https://jadmoves.com/blog/how-to-choose-a-reliable-moving-company/
+Redirect 301 /blogs/cheapest-furniture-moving-company-east-riyadh/ https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/
+Redirect 301 /blogs/cheap-furniture-moving-west-riyadh/ https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/
+Redirect 301 /blogs/24-hour-furniture-moving-in-riyadh/ https://jadmoves.com/blog/fast-furniture-moving-plan-riyadh/
+Redirect 301 /blogs/furniture-moving-company-in-northern-riyadh/ https://jadmoves.com/areas/north-riyadh/
+Redirect 301 /blogs/moving-furniture-in-riyadh/ https://jadmoves.com/moving-furniture-inside-riyadh/
+RedirectMatch 301 ^/blogs(/.*)?$ https://jadmoves.com/blog/
 
 Redirect 301 /districts/ https://jadmoves.com/areas/
-RedirectMatch 404 ^/storage(/.*)?$
+RedirectMatch 301 ^/storage(/.*)?$ https://jadmoves.com/services/
 
 
 # ---- GZIP & Brotli Compression ----
