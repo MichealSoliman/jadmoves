@@ -12,6 +12,10 @@ RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.jadmoves\.com$ [NC]
 RewriteRule ^(.*)$ https://jadmoves.com/$1 [L,R=301]
 
+# ---- Redirect index.html to clean canonical URL ----
+RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+RewriteRule ^(.*)index\.html$ https://jadmoves.com/$1 [L,R=301]
+
 # ---- Trailing Slash Normalization ----
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_URI} !(.*)/$
