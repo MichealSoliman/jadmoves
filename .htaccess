@@ -4,6 +4,26 @@
 
 RewriteEngine On
 
+# ---- 301 legacy URLs. mod_rewrite on purpose: the old RedirectMatch catch-all won over every specific Redirect ----
+RewriteRule ^blogs/moving-furniture-for-villas-and-palaces-in-riyadh/*$ https://jadmoves.com/villa-moving-in-riyadh/ [L,R=301]
+RewriteRule ^blogs/best-furniture-moving-company-riyadh/*$ https://jadmoves.com/best-furniture-moving-company-riyadh/ [L,R=301]
+RewriteRule ^blogs/best-furniture-moving-company-west-riyadh/*$ https://jadmoves.com/best-furniture-moving-company-riyadh/ [L,R=301]
+RewriteRule ^blogs/best-full-service-furniture-moving-company-riyadh/*$ https://jadmoves.com/services/ [L,R=301]
+RewriteRule ^blogs/best-office-and-company-moving-company-riyadh/*$ https://jadmoves.com/office-moving-in-riyadh/ [L,R=301]
+RewriteRule ^blogs/furniture-packing-in-riyadh/*$ https://jadmoves.com/packaging/ [L,R=301]
+RewriteRule ^blogs/protecting-furniture-from-moisture/*$ https://jadmoves.com/blog/protecting-furniture-from-moisture/ [L,R=301]
+RewriteRule ^blogs/moving-furniture-safely-expanded/*$ https://jadmoves.com/blog/furniture-moving-steps-riyadh/ [L,R=301]
+RewriteRule ^blogs/furniture-moving-prices-in-riyadh/*$ https://jadmoves.com/blog/furniture-moving-prices-riyadh/ [L,R=301]
+RewriteRule ^blogs/how-to-choose-a-reliable-moving-company/*$ https://jadmoves.com/blog/how-to-choose-a-reliable-moving-company/ [L,R=301]
+RewriteRule ^blogs/cheapest-furniture-moving-company-east-riyadh/*$ https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/ [L,R=301]
+RewriteRule ^blogs/cheap-furniture-moving-west-riyadh/*$ https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/ [L,R=301]
+RewriteRule ^blogs/24-hour-furniture-moving-in-riyadh/*$ https://jadmoves.com/blog/fast-furniture-moving-plan-riyadh/ [L,R=301]
+RewriteRule ^blogs/furniture-moving-company-in-northern-riyadh/*$ https://jadmoves.com/areas/north-riyadh/ [L,R=301]
+RewriteRule ^blogs/moving-furniture-in-riyadh/*$ https://jadmoves.com/moving-furniture-inside-riyadh/ [L,R=301]
+RewriteRule ^blogs(/.*)?$ https://jadmoves.com/blog/ [L,R=301]
+RewriteRule ^districts/*$ https://jadmoves.com/areas/ [L,R=301]
+RewriteRule ^storage(/.*)?$ https://jadmoves.com/services/ [L,R=301]
+
 # ---- Force HTTPS ----
 RewriteCond %{HTTPS} off
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
@@ -29,31 +49,9 @@ ErrorDocument 500 /500.html
 Options -Indexes
 
 # ---- Protect Sensitive Files ----
-<FilesMatch "^(\.htaccess|\.htpasswd|\.env|composer\.json|composer\.lock|package\.json|db\.php|test-db\.php)$">
+<FilesMatch "^(\.?htaccess|\.htpasswd|\.env|composer\.(json|lock)|package(-lock)?\.json|comments\.json|db\.php|test-db\.php|(tailwind|postcss)\.config\.js|scratch_footer\.txt|.*\.(py|pyc|md|sql|log|bak))$">
   Require all denied
 </FilesMatch>
-
-# ---- 301 Reclaim Ranking Authority from Legacy Blog & Storage URLs (GSC Pages.csv) ----
-Redirect 301 /blogs/moving-furniture-for-villas-and-palaces-in-riyadh/ https://jadmoves.com/villa-moving-in-riyadh/
-Redirect 301 /blogs/best-furniture-moving-company-riyadh/ https://jadmoves.com/best-furniture-moving-company-riyadh/
-Redirect 301 /blogs/best-furniture-moving-company-west-riyadh/ https://jadmoves.com/best-furniture-moving-company-riyadh/
-Redirect 301 /blogs/best-full-service-furniture-moving-company-riyadh/ https://jadmoves.com/services/
-Redirect 301 /blogs/best-office-and-company-moving-company-riyadh/ https://jadmoves.com/office-moving-in-riyadh/
-Redirect 301 /blogs/furniture-packing-in-riyadh/ https://jadmoves.com/packaging/
-Redirect 301 /blogs/protecting-furniture-from-moisture/ https://jadmoves.com/packaging/
-Redirect 301 /blogs/moving-furniture-safely-expanded/ https://jadmoves.com/blog/furniture-moving-steps-riyadh/
-Redirect 301 /blogs/furniture-moving-prices-in-riyadh/ https://jadmoves.com/blog/furniture-moving-prices-riyadh/
-Redirect 301 /blogs/how-to-choose-a-reliable-moving-company/ https://jadmoves.com/blog/how-to-choose-a-reliable-moving-company/
-Redirect 301 /blogs/cheapest-furniture-moving-company-east-riyadh/ https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/
-Redirect 301 /blogs/cheap-furniture-moving-west-riyadh/ https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/
-Redirect 301 /blogs/24-hour-furniture-moving-in-riyadh/ https://jadmoves.com/blog/fast-furniture-moving-plan-riyadh/
-Redirect 301 /blogs/furniture-moving-company-in-northern-riyadh/ https://jadmoves.com/areas/north-riyadh/
-Redirect 301 /blogs/moving-furniture-in-riyadh/ https://jadmoves.com/moving-furniture-inside-riyadh/
-RedirectMatch 301 ^/blogs(/.*)?$ https://jadmoves.com/blog/
-
-Redirect 301 /districts/ https://jadmoves.com/areas/
-RedirectMatch 301 ^/storage(/.*)?$ https://jadmoves.com/services/
-
 
 # ---- GZIP & Brotli Compression ----
 <IfModule mod_deflate.c>

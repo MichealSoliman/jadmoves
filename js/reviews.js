@@ -2,11 +2,14 @@
  * Jad Moves - Unified Real Reviews & Structured Data Component
  * - Pure Vanilla JavaScript & HTML (Zero external heavy libraries)
  * - Compliant with Google Search Essentials & Self-Serving Reviews Policy
- * - Only feeds JSON-LD AggregateRating when real user data is present
+ * - No rating JSON-LD: Google does not allow self-serving review markup for local businesses
  */
 
 (function () {
     'use strict';
+
+    // Off until the owner confirms the stored reviews come from real customers. Set to true to show them.
+    const REVIEWS_ENABLED = false;
 
     // Global config
     const API_ENDPOINT = '/comments-api.php';
@@ -28,6 +31,10 @@
         constructor() {
             this.container = document.getElementById('jadmoves-reviews-container');
             if (!this.container) return;
+            if (!REVIEWS_ENABLED) {
+                this.container.style.display = 'none';
+                return;
+            }
 
             this.pageService = this.container.getAttribute('data-service') || 'نقل عفش شامل بالرياض';
             this.pageDistrict = this.container.getAttribute('data-district') || 'جميع أحياء الرياض';
@@ -135,12 +142,12 @@
                             <!-- Left: Rating Big Number -->
                             <div class="text-center md:text-right border-b md:border-b-0 md:border-l border-slate-800 pb-6 md:pb-0 md:pl-6">
                                 <div class="text-5xl font-black text-white tracking-tight flex items-center justify-center md:justify-start gap-2">
-                                    <span>${total > 0 ? avg : '5.0'}</span>
+                                    <span>${total > 0 ? avg : '—'}</span>
                                     <span class="text-2xl text-yellow-400">★</span>
                                 </div>
-                                <div class="text-yellow-400 text-xl tracking-widest my-2">★★★★★</div>
+                                <div class="text-yellow-400 text-xl tracking-widest my-2">${total > 0 ? '★'.repeat(Math.round(avg)) : ''}</div>
                                 <p class="text-xs sm:text-sm text-slate-400 font-medium">
-                                    ${total > 0 ? `بناءً على <strong>${total}</strong> تقييماً موثقاً` : 'تقييمات وثقة عملاء جاد موفز بالرياض'}
+                                    ${total > 0 ? `بناءً على <strong>${total}</strong> تقييم عبر الموقع` : 'لا توجد تقييمات بعد'}
                                 </p>
                             </div>
 
@@ -148,10 +155,10 @@
                             <div class="text-center px-2">
                                 <div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-semibold mb-2">
                                     <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
-                                    مراجعات حقيقية وموثقة
+                                    تقييمات مرسلة عبر الموقع
                                 </div>
                                 <p class="text-xs text-slate-400 leading-relaxed">
-                                    تجمع التقييمات عبر نموذج الموقع المباشر ومن منصة Google Business Profile لضمان عدم وجود أي تقييمات زائفة.
+                                    تُرسل هذه التقييمات من الزوار عبر نموذج الموقع.
                                 </p>
                             </div>
 
@@ -197,7 +204,7 @@
                             </div>
                             <div class="pt-3 border-t border-slate-800/80 flex items-center justify-between text-[11px] text-slate-500">
                                 <span>📍 ${this.escapeHtml(c.district || 'الرياض')}</span>
-                                <span class="text-slate-400 font-medium">✓ تقييم موثق</span>
+                                <span class="text-slate-400 font-medium">تقييم عبر الموقع</span>
                             </div>
                         </div>
                     `;
@@ -287,10 +294,6 @@
             this.container.innerHTML = html;
             this.bindEvents();
 
-            // Inject JSON-LD dynamically ONLY if real reviews exist
-            if (total > 0 && comments.length > 0) {
-                this.injectStructuredData(stats, comments);
-            }
         }
 
         bindEvents() {
@@ -346,7 +349,7 @@
                             form.reset();
                             setTimeout(() => {
                                 modal.classList.add('hidden');
-                                this.init(); // Refresh reviews
+                                this.fetchData(); // Refresh reviews
                             }, 1500);
                         } else {
                             msgBox.innerText = resData.error || 'حدث خطأ أثناء حفظ التقييم.';
@@ -361,55 +364,6 @@
                     }
                 });
             }
-        }
-
-        injectStructuredData(stats, comments) {
-            // Remove existing dynamic script if present
-            const oldScript = document.getElementById('dynamic-reviews-jsonld');
-            if (oldScript) oldScript.remove();
-
-            const reviewItems = comments.slice(0, 5).map(c => ({
-                "@type": "Review",
-                "author": {
-                    "@type": "Person",
-                    "name": c.name || "عميل جاد موفز"
-                },
-                "datePublished": c.date ? c.date.split(' ')[0] : new Date().toISOString().split('T')[0],
-                "reviewBody": c.text,
-                "reviewRating": {
-                    "@type": "Rating",
-                    "ratingValue": c.rating,
-                    "bestRating": 5,
-                    "worstRating": 1
-                }
-            }));
-
-            const jsonLd = {
-                "@context": "https://schema.org",
-                "@type": "Service",
-                "@id": window.location.href + "#service-reviews",
-                "name": this.pageService,
-                "provider": {
-                    "@type": "MovingCompany",
-                    "@id": "https://jadmoves.com/#organization",
-                    "name": "شركة جاد موفز لنقل العفش بالرياض",
-                    "url": "https://jadmoves.com/"
-                },
-                "aggregateRating": {
-                    "@type": "AggregateRating",
-                    "ratingValue": parseFloat(stats.average_rating).toFixed(1),
-                    "reviewCount": stats.total_reviews,
-                    "bestRating": 5,
-                    "worstRating": 1
-                },
-                "review": reviewItems
-            };
-
-            const script = document.createElement('script');
-            script.id = 'dynamic-reviews-jsonld';
-            script.type = 'application/ld+json';
-            script.textContent = JSON.stringify(jsonLd);
-            document.head.appendChild(script);
         }
 
         escapeHtml(str) {

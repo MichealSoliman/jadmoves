@@ -15,5 +15,6 @@ try {
     $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
 } catch (PDOException $e) {
-    die("Database Connection Failed: " . $e->getMessage());
+    http_response_code(500);
+    die(json_encode(['error' => 'Service unavailable']));
 }

@@ -7,9 +7,7 @@
     <!-- الصفحة الرئيسية -->
     <url>
         <loc>https://jadmoves.com/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>1.00</priority>
+        <lastmod>2026-12-26</lastmod>
         <image:image>
             <image:loc>https://jadmoves.com/img/moving-furniture-in-riyadh.webp</image:loc>
             <image:title>صور نقل عفش بالرياض شركة جاد موفز</image:title>
@@ -39,310 +37,224 @@
     <!-- صفحات الخدمات والتعريف (Money Pages) -->
     <url>
         <loc>https://jadmoves.com/moving-furniture-inside-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.95</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/services/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>daily</changefreq>
-        <priority>0.95</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/villa-moving-in-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.95</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/pickup-furniture-moving-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.95</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/ikea-furniture-moving-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.95</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/transportation/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/packaging/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/furniture-assembly/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/additional-services/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/office-moving-in-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/bedroom-moving/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/electronics-moving-in-riyadh/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/best-furniture-moving-company-riyadh/</loc>
-        <lastmod>2026-11-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/furniture-moving-outside-riyadh/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/about/</loc>
-        <lastmod>2026-10-25</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
 
     <!-- صفحات Local SEO الأحياء المخصصة (Areas SILO) -->
     <url>
         <loc>https://jadmoves.com/areas/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-almalqa/</loc>
-        <lastmod>2026-10-17</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-alyasmin/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-hittin/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-alnakheel/</loc>
-        <lastmod>2026-10-17</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-alnarjis/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-alrawdah/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-alolaya/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-almalaz/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/terms-and-conditions/</loc>
-        <lastmod>2026-10-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.40</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/privacy-policy/</loc>
-        <lastmod>2026-10-04</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.40</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/dyna-furniture-moving-riyadh/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/furniture-moving-steps-riyadh/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/furniture-moving-prices-riyadh/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/how-to-choose-a-reliable-moving-company/</loc>
-        <lastmod>2026-10-28</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/cheapest-furniture-moving-company-in-riyadh/</loc>
-        <lastmod>2026-11-22</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/moving-furniture-from-riyadh-to-cities/</loc>
-        <lastmod>2026-11-22</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/riyadh-truck-restriction-hours-and-moving-tips/</loc>
-        <lastmod>2026-11-22</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-al-aridh/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-dhahrat-laban/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/hayu-al-mounsiya/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.80</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/kitchen-moving-in-riyadh/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/hotel-furniture-moving-riyadh/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/kids-room-moving-riyadh/</loc>
-        <lastmod>2026-12-01</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/blog/fast-furniture-moving-plan-riyadh/</loc>
-        <lastmod>2026-11-28</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.85</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/east-riyadh/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.92</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/north-riyadh/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.92</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/south-riyadh/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.92</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/areas/west-riyadh/</loc>
-        <lastmod>2026-12-07</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.92</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/cities/</loc>
-        <lastmod>2026-12-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.90</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/cities/riyadh-to-jeddah/</loc>
-        <lastmod>2026-12-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.88</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/cities/riyadh-to-dammam/</loc>
-        <lastmod>2026-12-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.88</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/cities/riyadh-to-makkah/</loc>
-        <lastmod>2026-12-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.88</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/cities/riyadh-to-madinah/</loc>
-        <lastmod>2026-12-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.88</priority>
+        <lastmod>2026-12-26</lastmod>
     </url>
     <url>
         <loc>https://jadmoves.com/cities/riyadh-to-qassim/</loc>
-        <lastmod>2026-12-09</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.88</priority>
+        <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/areas/hayu-alrimal/</loc>
+        <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/areas/central-riyadh/</loc>
+        <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/blog/how-to-move-tv-fridge-washing-machine/</loc>
+        <lastmod>2026-12-26</lastmod>
+    </url>
+    <url>
+        <loc>https://jadmoves.com/blog/protecting-furniture-from-moisture/</loc>
+        <lastmod>2026-12-26</lastmod>
     </url>
 </urlset>

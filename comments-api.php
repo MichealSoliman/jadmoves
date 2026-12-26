@@ -68,7 +68,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             SELECT
                 id,
                 name,
-                email,
                 text,
                 rating,
                 service_type,
@@ -85,7 +84,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
             $comments[] = [
                 'id'           => (int)$row['id'],
                 'name'         => $row['name'],
-                'email'        => $row['email'],
                 'text'         => $row['text'],
                 'rating'       => (int)$row['rating'],
                 'service_type' => $row['service_type'],
@@ -106,7 +104,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
         http_response_code(500);
 
         echo json_encode([
-            'error' => $e->getMessage()
+            'error' => 'حدث خطأ في الخادم'
         ]);
     }
 
@@ -261,7 +259,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'comment' => [
                 'id'           => (int)$comment['id'],
                 'name'         => $comment['name'],
-                'email'        => $comment['email'],
                 'text'         => $comment['text'],
                 'rating'       => (int)$comment['rating'],
                 'service_type' => $comment['service_type'],
@@ -276,7 +273,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         http_response_code(500);
 
         echo json_encode([
-            'error' => $e->getMessage()
+            'error' => 'حدث خطأ في الخادم'
         ]);
     }
 
